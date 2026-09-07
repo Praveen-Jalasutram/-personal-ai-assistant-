@@ -1,5 +1,5 @@
 using Hangfire;
-using Serilog;
+using Microsoft.Extensions.Logging;
 
 namespace PersonalAssistant.Workers.Jobs
 {
