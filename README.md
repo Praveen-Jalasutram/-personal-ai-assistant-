@@ -194,7 +194,7 @@ MIT License — See [LICENSE](./LICENSE) file for details.
 **Praveen Jalasutram**  
 - Email: praveenkumarj464@gmail.com
 - LinkedIn: [linkedin.com/in/praveen-jalasutram](https://linkedin.com/in/praveen-jalasutram)
-- GitHub: [@praveenjalasutram](https://github.com/praveenjalasutram)
+- GitHub: [Praveen Jalasutram](https://github.com/Praveen-joe)
 
 ## 📞 Support
 
